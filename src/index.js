@@ -18,7 +18,7 @@ initMqtt(async (topic, payload) => {
 
     return Point.measurement(measurement)
       .setTag("device", deviceId)
-      .setStringField("address", address)
+      .setTag("address", address)
       .setStringField("value", value)
       .setTimestamp(new Date());
   });

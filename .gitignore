@@ -1,3 +1,4 @@
 .env
 influxdb3-core
 influxdb3-explorer
+node_modules
